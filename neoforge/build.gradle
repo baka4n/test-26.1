@@ -1,6 +1,7 @@
 plugins {
     id 'multiloader-loader'
     id 'net.neoforged.moddev'
+    id 'java-library'
 }
 
 repositories {
@@ -11,8 +12,9 @@ repositories {
 }
 
 dependencies {
-    compileOnly "net.fabricmc:fabric-loader:${fabric_loader_version}"
-    compileOnly "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+
+    compileOnly("com.google.auto.service:auto-service-annotations:1.1.1")
+    annotationProcessor("com.google.auto.service:auto-service-annotations:1.1.1")
 }
 
 neoForge {
